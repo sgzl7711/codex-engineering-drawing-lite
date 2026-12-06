@@ -1,0 +1,78 @@
+{
+  "output_stem": "projection-step-example",
+  "title": "3-4 补画水平投影｜步骤示例",
+  "subtitle": "先定位斜切面端点，再把端点投影到俯视图",
+  "pixel_width": 1400,
+  "pixel_height": 850,
+  "xlim": [-10, 110],
+  "ylim": [-20, 80],
+  "equal_aspect": true,
+  "items": [
+    {
+      "type": "line",
+      "points": [[0, 60], [80, 60]],
+      "color": "axis",
+      "linewidth": 1.2,
+      "linestyle": "dashed"
+    },
+    {
+      "type": "line",
+      "points": [[0, 60], [0, 0], [80, 0], [80, 60]],
+      "color": "given",
+      "linewidth": 2
+    },
+    {
+      "type": "line",
+      "points": [[15, 60], [35, 15], [62, 15], [72, 60]],
+      "color": "result",
+      "linewidth": 2.4
+    },
+    {
+      "type": "point",
+      "xy": [35, 15],
+      "label": "p",
+      "color": "aux"
+    },
+    {
+      "type": "point",
+      "xy": [62, 15],
+      "label": "q",
+      "color": "aux"
+    },
+    {
+      "type": "arrow",
+      "start": [35, 15],
+      "end": [35, -12],
+      "color": "aux",
+      "linewidth": 1.4,
+      "linestyle": "dashed"
+    },
+    {
+      "type": "arrow",
+      "start": [62, 15],
+      "end": [62, -12],
+      "color": "aux",
+      "linewidth": 1.4,
+      "linestyle": "dashed"
+    },
+    {
+      "type": "text",
+      "xy": [8, 68],
+      "text": "主视图",
+      "color": "note",
+      "fontsize": 14
+    },
+    {
+      "type": "text",
+      "xy": [40, -17],
+      "text": "由特殊点向下作投影线",
+      "color": "note",
+      "fontsize": 12
+    }
+  ],
+  "legend": [
+    {"label": "已知轮廓", "color": "given", "linewidth": 2},
+    {"label": "辅助线", "color": "aux", "linewidth": 1.5, "linestyle": "dashed"},
+    {"label": "确认结果", "color": "result", "linewidth": 2.4}
+  ]
+}

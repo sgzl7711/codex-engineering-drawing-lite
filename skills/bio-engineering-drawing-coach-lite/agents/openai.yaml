@@ -1,0 +1,6 @@
+interface:
+  display_name: "工程制图学习教练（精简版）"
+  short_description: "快速二维工程制图分步讲解、辅助线标注与参考答案图生成"
+  default_prompt: "使用 $bio-engineering-drawing-coach-lite，为这道工程制图题提供详细分步解答和精确二维标注图。"
+policy:
+  allow_implicit_invocation: true
